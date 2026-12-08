@@ -26,10 +26,10 @@ country:
   name: Australia
   adjective: Australian
 create_goals:
-  previous_next_links: false
+  previous_next_links: true
   goals: []
 create_indicators:
-  previous_next_links: false
+  previous_next_links: true
 create_pages:
   - filename: ''
     folder: /goals
@@ -216,7 +216,7 @@ progress_status:
   status_types: []
 progressive_web_app: {}
 proxy_indicators: {}
-remote_data_prefix: https://open-sdg.org/open-sdg-data-starter
+remote_data_prefix: https://nrp-saotomeandprincipe.github.io/SDG-Data
 reporting_status:
   title: status.reporting_status
   description: status.description
@@ -231,7 +231,7 @@ reporting_status:
     - value: notapplicable
       label: status.not_applicable
       hide_on_goal_pages: false
-repository_url_data: https://github.com/open-sdg/open-sdg-data-starter
+repository_url_data: https://github.com/NRP-SaoTomeAndPrincipe/SDG-Data
 repository_url_site: ''
 search_index_boost: []
 search_index_extra_fields: []
